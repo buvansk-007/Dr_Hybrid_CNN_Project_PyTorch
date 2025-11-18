@@ -1,0 +1,12 @@
+batch_size: 16
+image_size: 224
+epochs: 15
+learning_rate: 0.0001
+train_dir: "STAGE2_SPLIT/train"
+val_dir: "STAGE2_SPLIT/val"
+test_dir: "STAGE2_SPLIT/test"
+model_save_path: "models/stage2_hybrid.pth"
+num_classes: 5
+augmentation: true
+freeze_backbone_epochs: 2
+seed: 42
